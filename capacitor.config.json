@@ -1,0 +1,8 @@
+{
+  "appId": "de.example.dickkopf",
+  "appName": "Dickkopf",
+  "webDir": "dist",
+  "backgroundColor": "#174a8c",
+  "ios": { "contentInset": "never", "scrollEnabled": false },
+  "android": { "allowMixedContent": false }
+}

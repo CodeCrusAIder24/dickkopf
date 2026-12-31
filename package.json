@@ -1,0 +1,19 @@
+{
+  "name": "dickkopf",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/make-sw.mjs",
+    "preview": "vite preview --host --port 4173",
+    "icons": "node scripts/make-icons.mjs",
+    "test": "node --experimental-transform-types --no-warnings scripts/test-code.ts"
+  },
+  "devDependencies": {
+    "@fontsource/sofia-sans": "^6.0.0",
+    "@fontsource/sofia-sans-extra-condensed": "^6.0.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
