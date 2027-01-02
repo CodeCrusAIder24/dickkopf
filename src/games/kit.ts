@@ -38,6 +38,8 @@ export class World {
   rig: Rig; place: Place; who: string; r: Rng; t = 0; shake = 0; bits: Bit[] = []
   /** Maßstab: alle Figuren gleich hoch, egal wie groß Kopf und Frisur sind */
   k: number
+  /** Bisheriger Bestwert dieser Figur in diesem Spiel, 0 = noch keiner */
+  best = 0
   private talk: { s: string; t: number; d: number } | null = null; private quiet = 0
   constructor(public fig: Figure, public H: number, public top: number, public bottom: number, seed = Date.now()) {
     this.rig = new Rig(fig); this.place = place(fig.place); this.who = short(fig.name); this.r = rng(seed); this.k = clamp(172 / (topOf(fig) + SOLE), 0.46, 0.6)

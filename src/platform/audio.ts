@@ -44,6 +44,7 @@ export function sfx(k: Sfx, n?: number) { if (ac && should()) (S[k] as (n?: numb
 const SONG: Record<string, { bpm: number; root: number; bass: number[]; mel: (number | null)[]; swing: number }> = {
   climb: { bpm: 104, root: 98, bass: [0, 7, 3, 7, 5, 0, 7, 10], mel: [12, null, 15, null, 19, null, 15, 17, null, 12, null, 10, 12, null, null, null, 17, null, 15, null, 12, null, 10, 7, null, 10, null, 12, null, null, null, null], swing: 0.16 },
   catch: { bpm: 120, root: 110, bass: [0, 4, 7, 4, 5, 9, 7, 4], mel: [16, null, null, 19, null, 16, 12, null, 14, null, null, 17, null, 14, null, null, 19, null, 21, null, 19, null, 16, null, 14, 12, null, null, null, null, null, null], swing: 0.1 },
+  hop: { bpm: 126, root: 116, bass: [0, 7, 12, 7, 5, 9, 7, 2], mel: [12, null, 16, null, 19, null, null, 16, 21, null, 19, null, 16, null, null, null, 14, null, 17, null, 21, null, null, 17, 19, null, 16, null, 12, null, null, null], swing: 0.12 },
   run: { bpm: 138, root: 104, bass: [0, 0, 7, 7, 5, 5, 3, 7], mel: [12, null, 12, 15, null, 12, null, 10, null, 7, null, 10, 12, null, null, null, 15, null, 15, 17, null, 15, null, 12, null, 10, null, 7, 12, null, null, null], swing: 0 },
 }
 let timer = 0

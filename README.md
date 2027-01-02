@@ -1,6 +1,6 @@
 # Dickkopf
 
-Baukasten für Chibi-Figuren mit drei Mini-Games. PWA in TypeScript und Canvas 2D, ohne Framework und ohne Laufzeit-Abhängigkeiten.
+Baukasten für Chibi-Figuren mit vier Mini-Games. PWA in TypeScript und Canvas 2D, ohne Framework und ohne Laufzeit-Abhängigkeiten.
 
 ```
 npm install

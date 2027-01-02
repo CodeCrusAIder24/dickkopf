@@ -38,7 +38,7 @@ class Play implements Scene {
   state: 'intro' | 'count' | 'play' | 'pause' | 'end' = 'intro'; game: Game; w: World; after = 0; left = 0; private last = 0
   auto = false; panel = 0; private lift = 0
   constructor(public f: Figure, public def: GameDef, public ended: () => void, public hud: (g: Game) => void, public count: (n: number) => void) { this.w = this.world(); this.game = def.make(this.w) }
-  private world() { return new World(this.f, stage.H, stage.top, stage.bottom) }
+  private world() { const w = new World(this.f, stage.H, stage.top, stage.bottom); w.best = best(this.f, this.def.id)?.score ?? 0; return w }
   private s() { return stage.H / this.w.H }
   private at(x: number, y: number): [number, number] { const s = this.s(); return [(x - 195) / s + 195, y / s] }
   resize() { if (this.state === 'intro' && Math.abs(stage.H - this.w.H) > 1) { this.w = this.world(); this.game = this.def.make(this.w) } }
