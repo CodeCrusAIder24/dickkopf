@@ -41,7 +41,7 @@ export async function load() {
   return save
 }
 let queue = Promise.resolve()
-export function persist() { const v = JSON.stringify(save); queue = queue.then(() => backend.set(KEY, v)).catch(() => {}); return queue }
+export function persist() { const v = JSON.stringify(save); queue = queue.then(() => backend.set(KEY, v)).then(() => backend.set(BAK, v)).catch(() => {}); return queue }
 /** Bittet den Browser, die Daten nicht aufzuräumen */
 export async function keep() { try { return (await navigator.storage?.persist?.()) ?? false } catch { return false } }
 export const isVolatile = () => volatile
